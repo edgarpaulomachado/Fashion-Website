@@ -1,30 +1,7 @@
 import type { Metadata } from "next";
-import { Poppins, Rufina, Inknut_Antiqua, Roboto_Slab } from "next/font/google";
+import { rufina, poppins, inknut, robotoSlab } from "./fonts";
 import "./globals.css";
 
-const rufina = Rufina({
-  variable: "--font-rufina",
-  subsets: ["latin"],
-  weight: "700"
-});
-
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: "500"
-});
-
-const inknutAntiqua = Inknut_Antiqua({
-  variable: "--font-inknut",
-  subsets: ["latin"],
-  weight: "700"
-});
-
-const robotoSlab = Roboto_Slab({
-  variable: "--font-roboto-slab",
-  subsets: ["latin"],
-  weight: "500"
-});
 
 export const metadata: Metadata = {
   title: "Rivo",
@@ -39,7 +16,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${rufina.variable} ${poppins.variable} ${inknutAntiqua.variable} ${robotoSlab.variable} antialiased`}
+        className={`${rufina.className} ${poppins.className} ${inknut.className} ${robotoSlab.className}`}
       >
         {children}
       </body>
