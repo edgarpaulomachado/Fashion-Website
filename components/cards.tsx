@@ -4,6 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import { motion, type Variants } from 'framer-motion';
 import { robotoSlab, poppins } from '@/app/fonts';
+import { containerVariants, itemVariants } from '@/constants';
 
 interface CardProps {
   title: string;
@@ -13,23 +14,6 @@ interface CardProps {
   price: number | string;
 }
 
-const containerVariants: Variants = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.2,
-    },
-  },
-};
-
-const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 40 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.6, ease: 'easeOut' },
-  },
-};
 
 export const Card: React.FC<CardProps> = ({ title, description, images, productName, price }) => {
   return (

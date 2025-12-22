@@ -8,6 +8,7 @@ import { Images } from '@/assets/images';
 import * as motion from "motion/react-client"
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import { BannerStyle } from '@/constants';
 
 export default function HomePage() {
     return (
@@ -33,7 +34,7 @@ export default function HomePage() {
                     scale: { type: "spring", visualDuration: 0.4, bounce: 0.5 },
                 }}
 
-                style={bannerDiv}
+                style={BannerStyle}
               />
              
             </div>
@@ -65,12 +66,3 @@ export default function HomePage() {
     );
 }
 
-const bannerDiv = {
-  width: '570px',
-  height: '717px',
-  backgroundColor: '#6BC785',
-  borderTopLeftRadius: '141px',
-  borderTopRightRadius: '45px',
-  borderBottomRightRadius: '150px',
-  borderBottomLeftRadius: '62px',
-}
